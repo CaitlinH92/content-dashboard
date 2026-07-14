@@ -178,6 +178,75 @@ body {
 .idea-text[contenteditable="true"] { outline: none; border-bottom: 1.5px dashed var(--sage); padding-bottom: 1px; cursor: text; }
 .idea-text[contenteditable="true"]:focus { background: #fffef9; border-radius: 3px; }
 
+/* Analytics Log */
+.analytics-section { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 28px; }
+.analytics-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+.analytics-header h2 { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; }
+.analytics-input-row { display: flex; gap: 8px; align-items: center; margin-bottom: 14px; }
+.analytics-input { width: 140px; font-size: 13px; font-family: inherit; padding: 8px 12px; border: 1.5px solid var(--border); border-radius: 9px; background: var(--light); color: var(--dark); outline: none; transition: border-color .15s; }
+.analytics-input:focus { border-color: var(--sage); background: var(--white); }
+.analytics-input::placeholder { color: #bbb; }
+.btn-log { font-size: 12px; font-weight: 700; padding: 8px 16px; background: var(--sage); color: #1a4a3f; border: none; border-radius: 9px; cursor: pointer; font-family: inherit; transition: opacity .15s; }
+.btn-log:hover { opacity: .8; }
+.analytics-note { font-size: 11px; color: var(--mid); }
+.analytics-table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+.analytics-table th { text-align: left; font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; color: var(--mid); padding: 0 0 6px; border-bottom: 1px solid var(--border); }
+.analytics-table th:last-child, .analytics-table td:last-child { text-align: right; }
+.analytics-table td { padding: 7px 0; border-bottom: 1px solid var(--border); color: var(--dark); }
+.analytics-table tr:last-child td { border-bottom: none; }
+.analytics-delta { font-size: 10px; font-weight: 700; }
+.analytics-delta.pos { color: #2d7a55; }
+.analytics-delta.neg { color: var(--terracotta); }
+.analytics-delta.zero { color: var(--mid); }
+.analytics-pace { font-size: 11px; color: var(--mid); margin-top: 10px; }
+.analytics-pace strong { color: var(--dark); }
+.analytics-empty { font-size: 12px; color: var(--mid); text-align: center; padding: 14px 0; font-style: italic; }
+
+/* Hashtag Sets */
+.hashtag-section { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 28px; }
+.hashtag-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+.hashtag-header h2 { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; }
+.btn-new-hashtag { font-size: 11px; font-weight: 700; padding: 5px 12px; background: var(--butter); color: var(--dark); border: none; border-radius: 7px; cursor: pointer; font-family: inherit; transition: opacity .15s; }
+.btn-new-hashtag:hover { opacity: .8; }
+.hashtag-list { display: flex; flex-direction: column; gap: 10px; }
+.hashtag-set-item { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+.hashtag-set-top { display: flex; align-items: center; gap: 8px; padding: 9px 12px; background: var(--light); border-bottom: 1px solid var(--border); }
+.hashtag-set-name { flex: 1; font-size: 12px; font-weight: 700; outline: none; border: none; background: transparent; font-family: inherit; color: var(--dark); }
+.hashtag-set-name:focus { background: var(--white); border-radius: 4px; padding: 2px 4px; }
+.hashtag-set-body { padding: 10px 12px; }
+.hashtag-set-tags { font-size: 11.5px; line-height: 1.7; color: var(--mid); font-family: inherit; border: none; outline: none; resize: none; width: 100%; background: transparent; min-height: 44px; }
+.hashtag-set-tags:focus { background: var(--light); border-radius: 6px; padding: 6px 8px; }
+.btn-copy-tags { font-size: 10px; font-weight: 700; padding: 4px 10px; background: var(--sage); color: #1a4a3f; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; flex-shrink: 0; transition: opacity .15s; }
+.btn-copy-tags:hover { opacity: .8; }
+.btn-delete-set { background: none; border: none; color: #ccc; cursor: pointer; font-size: 16px; padding: 0 2px; flex-shrink: 0; transition: color .12s; }
+.btn-delete-set:hover { color: var(--terracotta); }
+.hashtag-empty { font-size: 12px; color: var(--mid); text-align: center; padding: 14px 0; font-style: italic; }
+
+/* Video Scripts */
+.scripts-section { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 28px; }
+.scripts-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+.scripts-header h2 { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; }
+.scripts-header-right { display: flex; align-items: center; gap: 10px; }
+.scripts-header-right span { font-size: 11px; color: var(--mid); }
+.btn-new-script { font-size: 11px; font-weight: 700; padding: 5px 12px; background: var(--terracotta); color: white; border: none; border-radius: 7px; cursor: pointer; font-family: inherit; transition: opacity .15s; }
+.btn-new-script:hover { opacity: .8; }
+.scripts-list { display: flex; flex-direction: column; gap: 12px; }
+.script-card { border: 1.5px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+.script-card:focus-within { border-color: var(--sage); }
+.script-card-top { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--light); border-bottom: 1px solid var(--border); }
+.script-title { flex: 1; font-size: 13px; font-weight: 700; outline: none; font-family: inherit; color: var(--dark); background: transparent; border: none; }
+.script-title:empty::before { content: 'Untitled script'; color: #bbb; }
+.script-title:focus { background: var(--white); border-radius: 4px; padding: 2px 6px; }
+.script-pillar { font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 99px; border: 1.5px solid var(--border); background: var(--white); color: var(--mid); cursor: pointer; font-family: inherit; }
+.script-date { font-size: 10px; color: var(--mid); white-space: nowrap; flex-shrink: 0; }
+.btn-delete-script { background: none; border: none; color: #ccc; cursor: pointer; font-size: 16px; padding: 0 2px; flex-shrink: 0; transition: color .12s; }
+.btn-delete-script:hover { color: var(--terracotta); }
+.script-body { font-size: 12.5px; line-height: 1.8; font-family: inherit; color: var(--dark); padding: 14px; border: none; outline: none; resize: none; width: 100%; min-height: 160px; background: var(--white); white-space: pre-wrap; }
+.script-body:empty::before { content: 'Paste or type your script here...'; color: #bbb; pointer-events: none; }
+.script-save-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 14px 8px; background: var(--light); border-top: 1px solid var(--border); }
+.script-save-indicator { font-size: 9px; color: var(--mid); height: 12px; }
+.scripts-empty { font-size: 12px; color: var(--mid); text-align: center; padding: 20px 0; font-style: italic; }
+
 /* Tabs */
 .tab-nav { display: flex; gap: 6px; margin-bottom: 18px; }
 .tab-btn { font-size: 12px; font-weight: 700; padding: 7px 18px; border-radius: 9px; border: 1.5px solid var(--border); background: var(--white); color: var(--mid); cursor: pointer; font-family: inherit; transition: all .15s; display: flex; align-items: center; gap: 6px; }
@@ -203,7 +272,7 @@ body {
 
 <div class="header">
   <h1>Caitlin's Content Dashboard</h1>
-  <p>@puregoodofficial</p>
+  <p>@caitlin_a_henderson</p>
 </div>
 
 <div class="goals">
@@ -237,6 +306,46 @@ body {
   </div>
   <div class="ideas-list" id="ideas-list">
     <div class="ideas-empty">No ideas saved yet. Drop one above.</div>
+  </div>
+</div>
+
+<!-- ══ ANALYTICS LOG ══ -->
+<div class="analytics-section">
+  <div class="analytics-header">
+    <h2>📈 Follower Log</h2>
+    <span id="analytics-pace-badge" class="analytics-pace"></span>
+  </div>
+  <div class="analytics-input-row">
+    <input type="number" class="analytics-input" id="analytics-input" placeholder="Current followers (e.g. 67500)" min="0">
+    <button class="btn-log" onclick="logFollowers()">Log Count</button>
+  </div>
+  <div id="analytics-body">
+    <div class="analytics-empty">No entries yet. Log your first follower count above.</div>
+  </div>
+</div>
+
+<!-- ══ HASHTAG SETS ══ -->
+<div class="hashtag-section">
+  <div class="hashtag-header">
+    <h2>#️⃣ Hashtag Sets</h2>
+    <button class="btn-new-hashtag" onclick="addHashtagSet()">+ New Set</button>
+  </div>
+  <div class="hashtag-list" id="hashtag-list">
+    <div class="hashtag-empty">No hashtag sets yet. Add your first one above.</div>
+  </div>
+</div>
+
+<!-- ══ VIDEO SCRIPTS ══ -->
+<div class="scripts-section">
+  <div class="scripts-header">
+    <h2>📝 Video Scripts</h2>
+    <div class="scripts-header-right">
+      <span id="script-count"></span>
+      <button class="btn-new-script" onclick="addScriptCard()">+ New Script</button>
+    </div>
+  </div>
+  <div class="scripts-list" id="scripts-list">
+    <div class="scripts-empty">No scripts yet. Click + New Script to add one.</div>
   </div>
 </div>
 
@@ -855,7 +964,7 @@ let db;
 
 function openDB() {
   return new Promise((resolve, reject) => {
-    const req = indexedDB.open(DB_NAME, 3);
+    const req = indexedDB.open(DB_NAME, 6);
     req.onupgradeneeded = e => {
       const d = e.target.result;
       ['videos','captions','order'].forEach(s => {
@@ -866,6 +975,15 @@ function openDB() {
       }
       if (!d.objectStoreNames.contains('posted')) {
         d.createObjectStore('posted', { keyPath: 'cardId' });
+      }
+      if (!d.objectStoreNames.contains('scripts')) {
+        d.createObjectStore('scripts', { keyPath: 'id', autoIncrement: true });
+      }
+      if (!d.objectStoreNames.contains('analytics')) {
+        d.createObjectStore('analytics', { keyPath: 'id', autoIncrement: true });
+      }
+      if (!d.objectStoreNames.contains('hashtagsets')) {
+        d.createObjectStore('hashtagsets', { keyPath: 'id', autoIncrement: true });
       }
     };
     req.onsuccess = e => { db = e.target.result; resolve(); };
@@ -1376,6 +1494,250 @@ document.getElementById('idea-input').addEventListener('keydown', e => {
   if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); saveIdea(); }
 });
 
+// ══════════════════════════════════
+// Analytics Log
+// ══════════════════════════════════
+const GOAL_FOLLOWERS = 500000;
+const START_FOLLOWERS = 63000;
+const GOAL_DATE = new Date('2027-01-01');
+
+async function logFollowers() {
+  const input = document.getElementById('analytics-input');
+  const val = parseInt(input.value.trim(), 10);
+  if (!val || val < 1000) return;
+  const entry = { count: val, date: new Date().toISOString() };
+  const tx = db.transaction('analytics', 'readwrite');
+  const req = tx.objectStore('analytics').add(entry);
+  req.onsuccess = async () => {
+    entry.id = req.result;
+    input.value = '';
+    const all = await dbGetAll('analytics');
+    renderAnalytics(all);
+  };
+}
+
+function renderAnalytics(all) {
+  const body = document.getElementById('analytics-body');
+  if (!all.length) {
+    body.innerHTML = '<div class="analytics-empty">No entries yet. Log your first follower count above.</div>';
+    document.getElementById('analytics-pace-badge').textContent = '';
+    return;
+  }
+  all.sort((a,b) => a.id - b.id);
+  const recent = all.slice(-8).reverse();
+  const latest = recent[0].count;
+  const daysLeft = Math.max(1, Math.ceil((GOAL_DATE - new Date()) / 86400000));
+  const needed = Math.ceil((GOAL_FOLLOWERS - latest) / daysLeft);
+  const badge = document.getElementById('analytics-pace-badge');
+  badge.innerHTML = `Current: <strong>${latest.toLocaleString()}</strong> &nbsp;·&nbsp; Need <strong>${needed.toLocaleString()}/day</strong> to hit 500k`;
+
+  let rows = '';
+  recent.forEach((entry, i) => {
+    const prev = recent[i + 1];
+    const delta = prev ? entry.count - prev.count : null;
+    const d = new Date(entry.date);
+    const dateStr = d.toLocaleDateString('en-US', { month:'short', day:'numeric' }) + ', ' + d.toLocaleTimeString('en-US', { hour:'numeric', minute:'2-digit' });
+    let deltaHtml = '';
+    if (delta !== null) {
+      const cls = delta > 0 ? 'pos' : delta < 0 ? 'neg' : 'zero';
+      const sign = delta > 0 ? '+' : '';
+      deltaHtml = `<span class="analytics-delta ${cls}">${sign}${delta.toLocaleString()}</span>`;
+    }
+    rows += `<tr><td>${dateStr}</td><td><strong>${entry.count.toLocaleString()}</strong></td><td>${deltaHtml}</td><td><button onclick="deleteAnalyticsEntry(this,${entry.id})" style="background:none;border:none;color:#ccc;cursor:pointer;font-size:13px;padding:0;" title="Delete">×</button></td></tr>`;
+  });
+  body.innerHTML = `<table class="analytics-table"><thead><tr><th>Date</th><th>Followers</th><th>Change</th><th></th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+async function deleteAnalyticsEntry(btn, id) {
+  await dbDelete('analytics', id);
+  const all = await dbGetAll('analytics');
+  renderAnalytics(all);
+}
+
+async function loadAnalytics() {
+  const all = await dbGetAll('analytics');
+  if (all.length) renderAnalytics(all);
+}
+
+// ══════════════════════════════════
+// Hashtag Sets
+// ══════════════════════════════════
+async function addHashtagSet() {
+  const set = { name: 'New set', tags: '', date: new Date().toISOString() };
+  const tx = db.transaction('hashtagsets', 'readwrite');
+  const req = tx.objectStore('hashtagsets').add(set);
+  req.onsuccess = () => {
+    set.id = req.result;
+    const list = document.getElementById('hashtag-list');
+    const empty = list.querySelector('.hashtag-empty');
+    if (empty) empty.remove();
+    list.appendChild(buildHashtagSetEl(set));
+    list.querySelector('.hashtag-set-item:last-child .hashtag-set-name').focus();
+    updateScriptCount();
+  };
+}
+
+function buildHashtagSetEl(set) {
+  const el = document.createElement('div');
+  el.className = 'hashtag-set-item';
+  el.dataset.id = set.id;
+  el.innerHTML = `
+    <div class="hashtag-set-top">
+      <input class="hashtag-set-name" value="${escapeHtml(set.name)}" placeholder="Set name..." spellcheck="false">
+      <button class="btn-copy-tags" onclick="copyHashtagSet(this)">Copy</button>
+      <button class="btn-delete-set" onclick="deleteHashtagSet(this, ${set.id})" title="Delete">×</button>
+    </div>
+    <div class="hashtag-set-body">
+      <textarea class="hashtag-set-tags" rows="2" placeholder="#christianentrepreneur #faithandbusiness ...">${escapeHtml(set.tags)}</textarea>
+    </div>
+  `;
+  const nameEl = el.querySelector('.hashtag-set-name');
+  const tagsEl = el.querySelector('.hashtag-set-tags');
+  nameEl.addEventListener('blur', () => saveHashtagSet(set.id, nameEl.value, tagsEl.value));
+  tagsEl.addEventListener('blur', () => saveHashtagSet(set.id, nameEl.value, tagsEl.value));
+  tagsEl.addEventListener('input', () => { tagsEl.style.height = 'auto'; tagsEl.style.height = tagsEl.scrollHeight + 'px'; });
+  return el;
+}
+
+function copyHashtagSet(btn) {
+  const item = btn.closest('.hashtag-set-item');
+  const tags = item.querySelector('.hashtag-set-tags').value.trim();
+  if (!tags) return;
+  navigator.clipboard.writeText(tags).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = orig; }, 1500);
+  });
+}
+
+async function saveHashtagSet(id, name, tags) {
+  const tx = db.transaction('hashtagsets', 'readwrite');
+  const req = tx.objectStore('hashtagsets').get(id);
+  req.onsuccess = () => {
+    const set = req.result || { id, date: new Date().toISOString() };
+    set.name = name; set.tags = tags;
+    tx.objectStore('hashtagsets').put(set);
+  };
+}
+
+async function deleteHashtagSet(btn, id) {
+  btn.closest('.hashtag-set-item').remove();
+  await dbDelete('hashtagsets', id);
+  const list = document.getElementById('hashtag-list');
+  if (!list.querySelector('.hashtag-set-item')) {
+    list.innerHTML = '<div class="hashtag-empty">No hashtag sets yet. Add your first one above.</div>';
+  }
+}
+
+async function loadHashtagSets() {
+  const all = await dbGetAll('hashtagsets');
+  if (!all.length) return;
+  all.sort((a,b) => a.id - b.id);
+  const list = document.getElementById('hashtag-list');
+  const empty = list.querySelector('.hashtag-empty');
+  if (empty) empty.remove();
+  all.forEach(set => list.appendChild(buildHashtagSetEl(set)));
+}
+
+// ══════════════════════════════════
+// Video Scripts
+// ══════════════════════════════════
+const SCRIPT_PILLARS = { none:'No pillar', fear:'Fear & Doubt', faith:'Faith in Business', origin:'Origin Story', women:"Women's Encouragement", life:'Real Life' };
+const scriptSaveTimers = {};
+
+async function addScriptCard() {
+  const script = { title: '', pillar: 'none', text: '', date: new Date().toISOString() };
+  const tx = db.transaction('scripts', 'readwrite');
+  const req = tx.objectStore('scripts').add(script);
+  req.onsuccess = () => {
+    script.id = req.result;
+    const list = document.getElementById('scripts-list');
+    const empty = list.querySelector('.scripts-empty');
+    if (empty) empty.remove();
+    list.insertBefore(buildScriptEl(script), list.firstChild);
+    list.querySelector('.script-card .script-title').focus();
+    updateScriptCount();
+  };
+}
+
+function buildScriptEl(script) {
+  const el = document.createElement('div');
+  el.className = 'script-card';
+  el.dataset.id = script.id;
+  const d = new Date(script.date);
+  const dateStr = d.toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' });
+  const pillarOptions = Object.entries(SCRIPT_PILLARS).map(([v,l]) =>
+    `<option value="${v}" ${script.pillar === v ? 'selected' : ''}>${l}</option>`).join('');
+  el.innerHTML = `
+    <div class="script-card-top">
+      <div class="script-title" contenteditable="true" spellcheck="true">${escapeHtml(script.title)}</div>
+      <select class="script-pillar">${pillarOptions}</select>
+      <span class="script-date">${dateStr}</span>
+      <button class="btn-delete-script" onclick="deleteScript(this, ${script.id})" title="Delete">×</button>
+    </div>
+    <textarea class="script-body" placeholder="Paste or type your script here..." rows="8">${escapeHtml(script.text)}</textarea>
+    <div class="script-save-row">
+      <span class="script-save-indicator"></span>
+    </div>
+  `;
+  const titleEl = el.querySelector('.script-title');
+  const bodyEl = el.querySelector('.script-body');
+  const pillarEl = el.querySelector('.script-pillar');
+  const indEl = el.querySelector('.script-save-indicator');
+
+  function schedSave() {
+    indEl.textContent = 'saving...';
+    clearTimeout(scriptSaveTimers[script.id]);
+    scriptSaveTimers[script.id] = setTimeout(() => saveScript(script.id, el, indEl), 700);
+  }
+  titleEl.addEventListener('input', schedSave);
+  bodyEl.addEventListener('input', () => { bodyEl.style.height = 'auto'; bodyEl.style.height = bodyEl.scrollHeight + 'px'; schedSave(); });
+  pillarEl.addEventListener('change', schedSave);
+  // auto-size on load
+  setTimeout(() => { if (bodyEl.value) { bodyEl.style.height = 'auto'; bodyEl.style.height = bodyEl.scrollHeight + 'px'; } }, 0);
+  return el;
+}
+
+async function saveScript(id, el, indEl) {
+  const title = el.querySelector('.script-title').innerText.trim();
+  const text = el.querySelector('.script-body').value;
+  const pillar = el.querySelector('.script-pillar').value;
+  const tx = db.transaction('scripts', 'readwrite');
+  const req = tx.objectStore('scripts').get(id);
+  req.onsuccess = () => {
+    const s = req.result || { id, date: new Date().toISOString() };
+    s.title = title; s.text = text; s.pillar = pillar;
+    tx.objectStore('scripts').put(s);
+    if (indEl) { indEl.textContent = 'saved ✓'; setTimeout(() => { indEl.textContent = ''; }, 1800); }
+  };
+}
+
+async function deleteScript(btn, id) {
+  btn.closest('.script-card').remove();
+  await dbDelete('scripts', id);
+  updateScriptCount();
+  const list = document.getElementById('scripts-list');
+  if (!list.querySelector('.script-card')) {
+    list.innerHTML = '<div class="scripts-empty">No scripts yet. Click + New Script to add one.</div>';
+  }
+}
+
+async function loadScripts() {
+  const all = await dbGetAll('scripts');
+  if (!all.length) return;
+  all.sort((a,b) => a.id - b.id);
+  const list = document.getElementById('scripts-list');
+  const empty = list.querySelector('.scripts-empty');
+  if (empty) empty.remove();
+  all.forEach(s => list.insertBefore(buildScriptEl(s), list.firstChild));
+  updateScriptCount();
+}
+
+function updateScriptCount() {
+  const n = document.querySelectorAll('.script-card').length;
+  document.getElementById('script-count').textContent = n === 1 ? '1 script' : n > 1 ? `${n} scripts` : '';
+}
+
 // ── Init ──
 openDB().then(async () => {
   await loadOrder();
@@ -1383,6 +1745,9 @@ openDB().then(async () => {
   await loadCaptions();
   await loadVideos();
   await loadIdeas();
+  await loadAnalytics();
+  await loadHashtagSets();
+  await loadScripts();
 }).catch(() => console.warn('IndexedDB unavailable — changes won\'t persist.'));
 </script>
 </body>
